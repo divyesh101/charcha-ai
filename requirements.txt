@@ -1,0 +1,12 @@
+groq
+mistralai==1.5.2
+requests
+python-dotenv
+pymupdf
+beautifulsoup4
+youtube-transcript-api
+pydub
+static-ffmpeg
+fastapi
+uvicorn[standard]
+python-multipart
